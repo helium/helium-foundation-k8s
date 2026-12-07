@@ -20,7 +20,7 @@ spec:
         # TODO(pyth-upgrade/02): pin to the parameterized crank build that
         # supports the PYTH_* env vars below. 0.0.6 predates parameterization.
         - name: tuktuk-pyth-service-v2
-          image: public.ecr.aws/v0j6k5v6/tuktuk-pyth-service:0.0.15
+          image: public.ecr.aws/v0j6k5v6/tuktuk-pyth-service:0.0.16
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081
@@ -61,6 +61,8 @@ spec:
               value: pyt2F414BA6dPttK6RddPZUdHfapoBN24GL5wbrPCou
             - name: WORMHOLE_PROGRAM_ID
               value: HDw2E7P8X1SkCyjvoGsfBGAVUutKcj874bXjHrpVYrVL
+            - name: PYTH_URL_ORIGINS
+              value: https://tuktuk-pyth-v2.web.test-helium.com
 
           readinessProbe:
             failureThreshold: 3
