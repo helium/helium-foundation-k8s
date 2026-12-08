@@ -18,7 +18,7 @@ spec:
       serviceAccountName: public-monitoring-rds-monitoring-user-access
       containers:
         - name: helium-vote-service
-          image: public.ecr.aws/v0j6k5v6/helium-vote-service:0.1.18
+          image: public.ecr.aws/v0j6k5v6/helium-vote-service:0.1.19
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081
@@ -51,6 +51,8 @@ spec:
                 secretKeyRef:
                   name: dune-api-key
                   key: dune-api-key
+            - name: PROXY_VOTE_URL_ORIGINS
+              value: https://helium-vote-service.web.helium.io
 
           readinessProbe:
             failureThreshold: 5
