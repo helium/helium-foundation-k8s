@@ -61,6 +61,8 @@ spec:
               value: pyt2F414BA6dPttK6RddPZUdHfapoBN24GL5wbrPCou
             - name: WORMHOLE_PROGRAM_ID
               value: HDw2E7P8X1SkCyjvoGsfBGAVUutKcj874bXjHrpVYrVL
+            - name: PYTH_PRICE_ACCOUNTS
+              value: He5mhwVQQNvjFxqjEjFDb7enJWFwFJ7Rq7zknqBz89A5
             - name: PYTH_URL_ORIGINS
               value: https://tuktuk-pyth-v2.web.test-helium.com
 
